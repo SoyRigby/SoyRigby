@@ -1,0 +1,26 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "soyrigby",
+  "main": "src/index.js",
+  "compatibility_date": "2026-06-08",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS"
+  },
+  "vars": {
+    "CONTACT_TO": "hola@soyrigby.com",
+    "CONTACT_FROM": "Rigby Web <web@soyrigby.com>"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "routes": [
+    {
+      "pattern": "soyrigby.com",
+      "custom_domain": true
+    }
+  ]
+}

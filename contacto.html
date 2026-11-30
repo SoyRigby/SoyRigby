@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RIGBY — Contacto</title>
+  <meta name="description" content="Ponte en contacto con Rigby." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Kodchasan:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+</head>
+<body class="contacto theme-light">
+
+  <main class="contacto">
+    <div class="contacto__panel">
+    <form class="form" action="#" method="post">
+      <div class="form__col form__col--right">
+        <p class="form__intro">
+          Por favor, llena el siguiente formulario para poder establecer
+          contacto contigo.
+        </p>
+
+        <label class="field">
+          <span class="field__label">Nombre</span>
+          <input class="field__input" type="text" name="nombre" placeholder="Nombre" />
+        </label>
+
+        <label class="field">
+          <span class="field__label">E mail</span>
+          <input class="field__input" type="email" name="email" placeholder="Correo electrónico" />
+        </label>
+
+        <label class="field">
+          <span class="field__label">Teléfono</span>
+          <input class="field__input" type="tel" name="telefono" placeholder="Teléfono" />
+        </label>
+      </div>
+
+      <div class="form__col form__col--left">
+        <label class="field field--grow">
+          <span class="field__label">Comentarios</span>
+          <textarea class="field__input field__textarea" name="comentarios"
+                    placeholder="Escribe aquí tu mensaje…"></textarea>
+        </label>
+
+        <!-- Cloudflare Turnstile widget. -->
+        <div class="cf-turnstile" data-sitekey="0x4AAAAAADgxl6WowFUKZqpd"></div>
+
+        <p class="form__status" role="status" aria-live="polite" hidden></p>
+
+        <button class="form__submit" type="submit">Enviar</button>
+      </div>
+    </form>
+    </div>
+  </main>
+
+  <script src="js/shell.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
